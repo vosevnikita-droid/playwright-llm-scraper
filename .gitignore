@@ -1,0 +1,8 @@
+.env
+*.pyc
+__pycache__/
+.venv/
+venv/
+.playwright/
+results*.json
+.DS_Store
